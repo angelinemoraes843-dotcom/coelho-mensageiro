@@ -50,6 +50,12 @@ jobs:
         
 
 
+      - name: Extract source package
+      
+        run: unzip -q coelho-mensageiro-pronto-para-github-pages.zip -d .
+        
+
+
       - name: Set up Node.js 20
       
         uses: actions/setup-node@v4
@@ -62,12 +68,6 @@ jobs:
           
           cache-dependency-path: coelho-mensageiro/package-lock.json
           
-
-
-      - name: Extract source package
-      
-        run: unzip -q coelho-mensageiro-pronto-para-github-pages.zip -d .
-        
 
 
       - name: Check Base44 configuration
