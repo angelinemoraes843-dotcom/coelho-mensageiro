@@ -10,7 +10,11 @@ Aplicativo de mensagens feito com React, Vite e Base44.
 
 
 
-O código completo está no arquivo `coelho-mensageiro-source.zip`. O workflow do GitHub Actions o extrai, instala as dependências e compila o site para GitHub Pages. O pacote exclui credenciais, `.env.local`, `node_modules` e `dist`.
+[Baixar pacote-fonte preparado para GitHub Pages](./coelho-mensageiro-pronto-para-github-pages.zip)
+
+
+
+O workflow do GitHub Actions extrai o pacote, instala as dependências e compila o site. O pacote não inclui credenciais, `.env.local`, `node_modules` nem `dist`.
 
 
 
@@ -18,5 +22,9 @@ O código completo está no arquivo `coelho-mensageiro-source.zip`. O workflow d
 
 
 
-O site publicado usa o Base44 para autenticação, mensagens, dados e uploads. Configure as variáveis de Actions `VITE_BASE44_APP_ID` e `VITE_BASE44_APP_BASE_URL` nas configurações do repositório, selecione GitHub Actions como fonte em Settings → Pages e sincronize os schemas do app no Base44 antes de usar os fluxos autenticados.
+O GitHub Pages hospeda a interface; autenticação, mensagens, dados e uploads continuam usando o Base44. O workflow precisa das variáveis de Actions `VITE_BASE44_APP_ID` e `VITE_BASE44_APP_BASE_URL`. As rotas do site são publicadas automaticamente após cada commit em `main`.
+
+
+
+Antes de usar os fluxos autenticados, confirme as origens/redirects de login e sincronize os schemas no app Base44. A publicação no Pages não publica nem altera o app Base44.
 
